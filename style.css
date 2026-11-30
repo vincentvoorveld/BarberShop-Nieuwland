@@ -894,15 +894,23 @@ body {
 
     .footer-content {
         flex-direction: column;
+        align-items: center;
         text-align: center;
         gap: 2rem;
     }
-    
+
+    .footer-logo,
     .footer-links,
     .footer-social {
+        width: 100%;
+        flex: none;
         text-align: center;
     }
-    
+
+    .footer-links ul {
+        align-items: center;
+    }
+
     .social-buttons {
         justify-content: center;
     }
